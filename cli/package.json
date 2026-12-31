@@ -1,0 +1,41 @@
+{
+  "name": "@canihostthisgame/cli",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Find game hosting guides and split a supplied server bill using the Can I Host This Game? CLI.",
+  "keywords": [
+    "game-hosting",
+    "multiplayer",
+    "cli",
+    "canihostthisgame",
+    "game-server",
+    "terminal"
+  ],
+  "homepage": "https://canihostthisgame.com/developers",
+  "license": "MIT",
+  "author": "Tech by Build <mail@techbybuild.com> (https://techbybuild.com)",
+  "bin": {
+    "canihostthisgame": "bin/canihostthisgame.mjs"
+  },
+  "files": [
+    "bin/canihostthisgame.mjs"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techbybuild/canihostthisgame-mcp.git",
+    "directory": "cli"
+  },
+  "bugs": {
+    "url": "https://github.com/techbybuild/canihostthisgame-mcp/issues"
+  }
+}

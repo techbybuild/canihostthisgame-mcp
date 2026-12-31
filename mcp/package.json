@@ -1,0 +1,42 @@
+{
+  "name": "@canihostthisgame/mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Find game hosting guides and split a supplied server bill using the Can I Host This Game? MCP bridge.",
+  "keywords": [
+    "game-hosting",
+    "multiplayer",
+    "mcp",
+    "canihostthisgame",
+    "game-server",
+    "model-context-protocol",
+    "mcp-server"
+  ],
+  "homepage": "https://canihostthisgame.com/developers",
+  "license": "MIT",
+  "author": "Tech by Build <mail@techbybuild.com> (https://techbybuild.com)",
+  "bin": {
+    "canihostthisgame-mcp": "bin/canihostthisgame-mcp.mjs"
+  },
+  "files": [
+    "bin/canihostthisgame-mcp.mjs"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techbybuild/canihostthisgame-mcp.git",
+    "directory": "mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/techbybuild/canihostthisgame-mcp/issues"
+  }
+}
