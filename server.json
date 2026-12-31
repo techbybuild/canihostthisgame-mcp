@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.techbybuild/canihostthisgame-mcp",
+  "name": "com.canihostthisgame/canihostthisgame-mcp",
   "title": "Can I Host This Game?",
   "description": "Find multiplayer hosting guides and split a server bill among friends.",
   "websiteUrl": "https://canihostthisgame.com/developers",
@@ -9,5 +9,6 @@
     "source": "github"
   },
   "version": "1.0.0",
+  "icons": [{ "src": "https://canihostthisgame.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
   "remotes": [{ "type": "streamable-http", "url": "https://canihostthisgame.com/mcp" }]
 }
